@@ -1,17 +1,15 @@
 # 📊 Data Science Job Market & Salary Analysis (Excel Dashboard)
 
-<img width="1616" height="774" alt="Dashboard" src="https://github.com/user-attachments/assets/4d62a7d3-7656-44c6-a249-aca4c1b004ff" />
+![Dashboard](assets/dashboard.png)
 
 ## 📌 Overview
 An interactive Excel dashboard built on **12,500+ data-related job postings** to compare salaries, job roles, employment types and hiring platforms. It helps job seekers and recruiters make data-driven decisions.
 
 **Data:** [Data Jobs dataset by Luke Barousse](https://huggingface.co/datasets/lukebarousse/data_jobs) · **Tool:** Microsoft Excel
 
-<details>
-  <summary>👀 View raw dataset sample</summary>
-  <br>
-  <img src="assets/raw_data_sample.png" alt="Raw Data Sample" width="100%">
-</details>
+**Raw dataset sample:**
+
+![Raw Data Sample](assets/raw_data_sample.png)
 
 ## 🎯 Business Questions
 1. How do median salaries compare across data roles?
@@ -32,4 +30,3 @@ An interactive Excel dashboard built on **12,500+ data-related job postings** to
 ## 🚀 How to Use
 1. Download `Data_Science_Salary_Dashboard.xlsx`.
 2. Open it in Microsoft Excel and go to the **Final** sheet.
-3. Use the yellow drop-downs (**Job Title**, **Country**, **Type**) to filter all charts and KPI cards.
